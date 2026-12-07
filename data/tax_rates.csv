@@ -1,0 +1,27 @@
+city,lower_bound,upper_bound,tax_rate
+London,0,37700,0.20
+London,37700,125140,0.40
+London,125140,inf,0.45
+Hong Kong,0,50000,0.02
+Hong Kong,50000,100000,0.06
+Hong Kong,100000,150000,0.10
+Hong Kong,150000,200000,0.14
+Hong Kong,200000,inf,0.17
+Singapore,0,20000,0.00
+Singapore,20000,30000,0.02
+Singapore,30000,40000,0.035
+Singapore,40000,80000,0.07
+Singapore,80000,120000,0.115
+Singapore,120000,160000,0.15
+Singapore,160000,200000,0.18
+Singapore,200000,240000,0.19
+Singapore,240000,280000,0.195
+Singapore,280000,320000,0.20
+Singapore,320000,500000,0.22
+Singapore,500000,1000000,0.23
+Singapore,1000000,inf,0.24
+Taipei,0,590000,0.05
+Taipei,590000,1330000,0.12
+Taipei,1330000,2660000,0.20
+Taipei,2660000,4980000,0.30
+Taipei,4980000,inf,0.40
